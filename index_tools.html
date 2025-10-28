@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ذكاء المستقبل - عبدالله وليد</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#071229;--blue:#2563eb;--accent:#6ee7b7;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Cairo',sans-serif;background:linear-gradient(180deg,var(--bg),#07142b);color:#e6eef8}
+    .wrap{max-width:1100px;margin:28px auto;padding:22px}
+    .lang-btn{position:fixed;top:16px;left:16px;background:var(--blue);color:#fff;padding:8px 12px;border-radius:8px;font-weight:800;cursor:pointer;z-index:999}
+    .hero{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+    .card{background:rgba(255,255,255,0.03);padding:18px;border-radius:12px}
+    h1{margin:0 0 8px;font-size:22px}
+    p.lead{color:var(--muted);margin:0 0 12px}
+    .intro-strong{font-weight:700;color:var(--accent);margin:8px 0;line-height:1.8}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:linear-gradient(90deg,var(--blue),#7c3aed);color:#fff;text-decoration:none;font-weight:700;margin-right:8px}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--accent)}
+    .sections{margin-top:18px}
+    .section-title{margin:14px 0 8px;color:var(--accent);font-weight:800}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+    .tool{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px;border:1px solid rgba(255,255,255,0.02)}
+    .tool h4{margin:0 0 6px;font-size:16px}
+    .small{font-size:13px;color:var(--muted)}
+    footer{margin-top:22px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap}
+    .en{display:none}
+    .logo{display:flex;gap:10px;align-items:center}
+    .logo svg{width:48px;height:48px}
+    .badge{background:var(--blue);color:#fff;padding:6px 10px;border-radius:8px;font-weight:800}
+    .testimonials{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;margin-top:12px}
+    .testi{background:rgba(255,255,255,0.02);padding:12px;border-radius:10px}
+  </style>
+</head>
+<body>
+  <button class="lang-btn" onclick="toggleLang()">English</button>
+
+  <div class="wrap" id="ar">
+    <div class="hero">
+      <div class="card" style="flex:1">
+        <div class="logo">
+          <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0%" stop-color="#2563eb" />
+                <stop offset="100%" stop-color="#7c3aed" />
+              </linearGradient>
+            </defs>
+            <rect x="6" y="6" width="88" height="88" rx="14" fill="url(#g)" />
+            <path d="M30 64 L46 36 L64 64 Z" fill="#fff" opacity="0.95"/>
+          </svg>
+          <div>
+            <div style="font-weight:900;color:var(--blue)">عبدالله وليد</div>
+            <div style="font-size:12px;color:var(--muted)">— اربح بخبرتك في الذكاء الاصطناعي</div>
+          </div>
+        </div>
+
+        <h1>🚀 ذكاء المستقبل</h1>
+        <p class="lead">هل تعلم أن مشكلتك يمكن أن تتحول إلى فرصة؟ أدوات الذكاء الاصطناعي لم تعد فقط للمحترفين — بل أصبحت وسيلة لكل شخص يريد أن يغيّر حياته. من كتابة فكرة مشروعك، إلى تصميمه وتسويقه، هذه الأدوات تمنحك القوة لتحويل التحديات اليومية إلى حلول مبتكرة ومشاريع تدرّ دخلاً حقيقياً.</p>
+
+        <p class="intro-strong">تخيل أن الوقت الذي كنت تضيع فيه في البحث أو التصميم أو الكتابة، يمكن الآن أن يُختصر في دقائق بذكاء هذه الأدوات. سواء كنت صانع محتوى، مسوق، معلم، أو رائد أعمال — سيساعدك هذا الدليل على تحويل أي مشكلة تواجهك إلى فرصة نجاح باستخدام الذكاء الاصطناعي.</p>
+
+        <div style="margin-top:10px">
+          <a class="btn" href="#tools_ar">عرض الأدوات</a>
+          <a class="btn ghost" href="mailto:abdullah@example.com">تواصل معي</a>
+          <a id="buyBtn" class="btn" href="#" onclick="onBuy()">اشترِ الآن</a>
+        </div>
+
+        <div style="margin-top:12px;font-size:13px;color:var(--muted)">إعداد وتصميم: <strong>عبدالله وليد — خبير الذكاء الاصطناعي</strong></div>
+      </div>
+    </div>
+
+    <!-- قسم الأدوات -->
+    <div class="sections" id="tools_ar">
+      <h2 class="section-title">🛠️ أدوات الذكاء الاصطناعي</h2>
+      <div class="grid">
+        <div class="tool">
+          <h4>ChatGPT</h4>
+          <p class="small">مساعد ذكي لإنشاء نصوص، مقالات، وأفكار مبتكرة بسرعة.</p>
+          <a class="btn" href="https://chat.openai.com" target="_blank">زيارة الأداة</a>
+        </div>
+        <div class="tool">
+          <h4>DALL·E</h4>
+          <p class="small">توليد صور وفنون رقمية من النصوص بسهولة.</p>
+          <a class="btn" href="https://openai.com/dall-e" target="_blank">زيارة الأداة</a>
+        </div>
+        <div class="tool">
+          <h4>Canva AI</h4>
+          <p class="small">تصميم رسومات، شعارات، ومحتوى بصري باستخدام الذكاء الاصطناعي.</p>
+          <a class="btn" href="https://www.canva.com" target="_blank">زيارة الأداة</a>
+        </div>
+        <div class="tool">
+          <h4>Notion AI</h4>
+          <p class="small">تنظيم الأفكار، كتابة المحتوى، وإدارة المشاريع بمساعدة الذكاء الاصطناعي.</p>
+          <a class="btn" href="https://www.notion.so/product/ai" target="_blank">زيارة الأداة</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
